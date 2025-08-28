@@ -21,7 +21,7 @@ library must identify which sections may be shared and which must not
 be shared.  The shared sections, when grouped together, are commonly
 referred to as the "text segment" whereas the non-shared (grouped)
 sections are commonly referred to as the "data segment".  The text
-segment is read-only and is usually comprised of executable code and
+segment is read-only and is usually composed of executable code and
 read-only data.  The data segment must be writable and it is this fact
 which makes it non-sharable.
 
